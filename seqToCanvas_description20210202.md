@@ -4,9 +4,11 @@
 
 Designed by Yuji Sode on [2021-02-02]
 
-## Description
-<pre>
+<details>
+	<summary><b>Description</b></summary>
+	<pre>
 HTML interface for seqToCanvas.
 Tool to convert text or hexadecimal sequence into canvas image as generative art.
 This tool describes another aspect of text.
-</pre>
+	</pre>
+</details>
