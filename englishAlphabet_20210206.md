@@ -6,7 +6,8 @@ Designed by Yuji Sode on [2021-02-06]
 
 <details>
 	<summary><b>Description</b></summary>
-	<pre>ABCDEFG
+	<pre>
+ABCDEFG
 HIJKLMN
 OPQRSTU
 VWXYZ
