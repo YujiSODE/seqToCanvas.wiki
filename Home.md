@@ -29,6 +29,11 @@ Welcome to the seqToCanvas wiki!
 <a href='https://github.com/YujiSODE/seqToCanvas/wiki/rectangularSpiral20210206'>
 	<img src='https://user-images.githubusercontent.com/19919184/107116599-bfbbec80-68b7-11eb-91e5-2222279ce657.png' alt='rectangularSpiral20210206'>
 </a>
+<!-- -->
+<!-- englishAlphabet_20210206 -->
+<a href='https://github.com/YujiSODE/seqToCanvas/wiki/englishAlphabet_20210206'>
+	<img src='https://user-images.githubusercontent.com/19919184/107117729-aae35700-68bf-11eb-828f-cf220b16eabd.png' alt='englishAlphabet_20210206'>
+</a>
 <!-- ==== template ==== -->
 <!-- -->
 <!-- description -->
