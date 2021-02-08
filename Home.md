@@ -19,6 +19,11 @@ Welcome to the seqToCanvas wiki!
 <a href='https://github.com/YujiSODE/seqToCanvas/wiki/LifeGame_20210204'>
 	<img src='https://user-images.githubusercontent.com/19919184/106874472-f1e31800-6718-11eb-9423-120006b5e06d.png' alt='LifeGame_20210204'>
 </a>
+<!-- -->
+<!-- seqToCanvas_js_v011beta_20210206 -->
+<a href='https://github.com/YujiSODE/seqToCanvas/wiki/seqToCanvas_js_v011beta_20210206'>
+	<img src='https://user-images.githubusercontent.com/19919184/107112620-52e72900-689c-11eb-96c1-0798fe7db889.png' alt='seqToCanvas_js_v011beta_20210206'>
+</a>
 <!-- ==== template ==== -->
 <!-- -->
 <!-- description -->
