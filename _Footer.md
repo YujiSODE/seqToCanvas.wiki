@@ -1,4 +1,4 @@
-### [Top](https://github.com/YujiSODE/seqToCanvas/wiki)
+### [seqToCanvas wiki](https://github.com/YujiSODE/seqToCanvas/wiki)
 ______
 # seqToCanvas
 Tool to convert text or hexadecimal sequence into canvas image as generative art.  
