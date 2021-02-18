@@ -2,7 +2,8 @@
 ![greetings_20210203](https://user-images.githubusercontent.com/19919184/106724082-27b9cb00-664b-11eb-95e7-2430cb65bd02.png)
 ![greetings_300x300](https://user-images.githubusercontent.com/19919184/106866447-cc054580-670f-11eb-8576-36f7524990d4.png)
 
-Designed by Yuji Sode on [2021-02-03]
+Designed by Yuji Sode on [2021-02-03]  
+[`seqToCanvas/seqToCanvas.js`]
 
 <details>
 	<summary><b>Description</b></summary>
