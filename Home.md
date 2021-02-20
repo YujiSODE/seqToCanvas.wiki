@@ -1,5 +1,8 @@
 Welcome to the seqToCanvas wiki!
-# `seqToCanvas/seqToCanvas.js`
+
+<!-- === [type:Line] === -->
+# [type:Line]
+`seqToCanvas/seqToCanvas.js`
 <!-- -->
 <!-- seqToCanvas_description20210202 -->
 <a href='https://github.com/YujiSODE/seqToCanvas/wiki/seqToCanvas_description20210202'>
@@ -35,6 +38,11 @@ Welcome to the seqToCanvas wiki!
 <a href='https://github.com/YujiSODE/seqToCanvas/wiki/englishAlphabet_20210206'>
 	<img src='https://user-images.githubusercontent.com/19919184/107117729-aae35700-68bf-11eb-828f-cf220b16eabd.png' alt='englishAlphabet_20210206'>
 </a>
+
+<!-- === [type:Arc] === -->
+# [type:Arc]
+`seqToCanvas/seqToCanvas_arc.js`
+<!-- -->
 <!-- ==== template ==== -->
 <!-- -->
 <!-- description -->
