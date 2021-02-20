@@ -43,6 +43,13 @@ Welcome to the seqToCanvas wiki!
 # [type:Arc]
 `seqToCanvas/seqToCanvas_arc.js`
 <!-- -->
+<!-- seqToCanvas_description20210220 -->
+<a href='https://github.com/YujiSODE/seqToCanvas/wiki/seqToCanvas_description20210220'>
+	<img src='https://user-images.githubusercontent.com/19919184/108592376-f3673e00-73b0-11eb-9b27-0240e0b24b27.png' alt='seqToCanvas_description20210220'>
+</a>
+
+<!-- === [type:###] === -->
+<!-- -->
 <!-- ==== template ==== -->
 <!-- -->
 <!-- description -->
