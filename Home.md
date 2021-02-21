@@ -47,6 +47,11 @@ Welcome to the seqToCanvas wiki!
 <a href='https://github.com/YujiSODE/seqToCanvas/wiki/seqToCanvas_description20210220'>
 	<img src='https://user-images.githubusercontent.com/19919184/108592376-f3673e00-73b0-11eb-9b27-0240e0b24b27.png' alt='seqToCanvas_description20210220'>
 </a>
+<!-- -->
+<!-- greetings_20210221 -->
+<a href='https://github.com/YujiSODE/seqToCanvas/wiki/greetings_20210221'>
+	<img src='https://user-images.githubusercontent.com/19919184/108619250-cf663400-7466-11eb-8c50-741af922bbc0.png' alt='greetings_20210221'>
+</a>
 
 <!-- === [type:###] === -->
 <!-- -->
