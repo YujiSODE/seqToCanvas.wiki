@@ -1,6 +1,6 @@
 Welcome to the seqToCanvas wiki!
 
-<!-- === [type:Line] === -->
+<!-- ============ [type:Line] ============ -->
 # [type:Line]
 `seqToCanvas/seqToCanvas.js`
 <!-- -->
@@ -39,7 +39,7 @@ Welcome to the seqToCanvas wiki!
 	<img src='https://user-images.githubusercontent.com/19919184/107117729-aae35700-68bf-11eb-828f-cf220b16eabd.png' alt='englishAlphabet_20210206'>
 </a>
 
-<!-- === [type:Arc] === -->
+<!-- ============ [type:Arc] ============ -->
 # [type:Arc]
 `seqToCanvas/seqToCanvas_arc.js`
 <!-- -->
@@ -53,9 +53,9 @@ Welcome to the seqToCanvas wiki!
 	<img src='https://user-images.githubusercontent.com/19919184/108619250-cf663400-7466-11eb-8c50-741af922bbc0.png' alt='greetings_20210221'>
 </a>
 
-<!-- === [type:###] === -->
+<!-- ============ [type:###] ============ -->
 <!-- -->
-<!-- ==== template ==== -->
+<!-- ############ template ############ -->
 <!-- -->
 <!-- description -->
 <!-- <a href='#'> -->
