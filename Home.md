@@ -11,7 +11,7 @@ Welcome to the seqToCanvas wiki!
 <!-- -->
 <!-- greetings_20210203 -->
 <a href='https://github.com/YujiSODE/seqToCanvas/wiki/greetings_20210203'>
-	<img src='https://user-images.githubusercontent.com/19919184/106724082-27b9cb00-664b-11eb-95e7-2430cb65bd02.png' alt='greetings_20210203'>
+	<img src='https://user-images.githubusercontent.com/19919184/108620380-338cf600-746f-11eb-9f44-bc8b65318484.png' alt='greetings_20210203'>
 </a>
 <!-- -->
 <!-- seqToCanvas_js_v01beta_20210203 -->
@@ -56,6 +56,11 @@ Welcome to the seqToCanvas wiki!
 <!-- seqToCanvas_js_v011beta_20210221 -->
 <a href='https://github.com/YujiSODE/seqToCanvas/wiki/seqToCanvas_js_v011beta_20210221'>
 	<img src='https://user-images.githubusercontent.com/19919184/108619891-37b71480-746b-11eb-9ae1-324e656f2a36.png' alt='seqToCanvas_js_v011beta_20210221'>
+</a>
+<!-- -->
+<!-- LifeGame_20210221 -->
+<a href='https://github.com/YujiSODE/seqToCanvas/wiki/LifeGame_20210221'>
+	<img src='https://user-images.githubusercontent.com/19919184/108620380-338cf600-746f-11eb-9f44-bc8b65318484.png' alt='LifeGame_20210221'>
 </a>
 
 <!-- ============ [type:###] ============ -->
