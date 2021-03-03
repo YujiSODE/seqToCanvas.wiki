@@ -66,7 +66,11 @@ Welcome to the seqToCanvas wiki!
 <!-- ============ [type:Dot] ============ -->
 # [type:Dot]
 `seqToCanvas_dot.js`
-
+<!-- -->
+<!-- seqToCanvas_description20210303 -->
+<a href='#'>
+	<img src='100x100Image' alt='#'>
+</a>
 <!-- ============ [type:###] ============ -->
 <!-- -->
 
