@@ -63,8 +63,13 @@ Welcome to the seqToCanvas wiki!
 	<img src='https://user-images.githubusercontent.com/19919184/108620380-338cf600-746f-11eb-9f44-bc8b65318484.png' alt='LifeGame_20210221'>
 </a>
 
+<!-- ============ [type:Dot] ============ -->
+# [type:Dot]
+<!-- `seqToCanvas/seqToCanvas.js` -->
+
 <!-- ============ [type:###] ============ -->
 <!-- -->
+
 <!-- ############ template ############ -->
 <!-- -->
 <!-- description -->
