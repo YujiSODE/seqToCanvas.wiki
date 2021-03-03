@@ -68,8 +68,8 @@ Welcome to the seqToCanvas wiki!
 `seqToCanvas_dot.js`
 <!-- -->
 <!-- seqToCanvas_description20210303 -->
-<a href='#'>
-	<img src='100x100Image' alt='#'>
+<a href='https://github.com/YujiSODE/seqToCanvas/wiki/seqToCanvas_description20210303'>
+	<img src='https://user-images.githubusercontent.com/19919184/109801706-30a9b680-7c62-11eb-9d68-afd5cc1aa9f4.png' alt='seqToCanvas_description20210303'>
 </a>
 <!-- ============ [type:###] ============ -->
 <!-- -->
