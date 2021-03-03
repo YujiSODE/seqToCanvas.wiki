@@ -65,7 +65,7 @@ Welcome to the seqToCanvas wiki!
 
 <!-- ============ [type:Dot] ============ -->
 # [type:Dot]
-<!-- `seqToCanvas/seqToCanvas.js` -->
+`seqToCanvas_dot.js`
 
 <!-- ============ [type:###] ============ -->
 <!-- -->
