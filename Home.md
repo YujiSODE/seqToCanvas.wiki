@@ -65,7 +65,7 @@ Welcome to the seqToCanvas wiki!
 
 <!-- ============ [type:Dot] ============ -->
 # [type:Dot]
-`seqToCanvas_dot.js`
+`seqToCanvas/seqToCanvas_dot.js`
 <!-- -->
 <!-- seqToCanvas_description20210303 -->
 <a href='https://github.com/YujiSODE/seqToCanvas/wiki/seqToCanvas_description20210303'>
